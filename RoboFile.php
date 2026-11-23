@@ -7,7 +7,6 @@ use Robo\Tasks;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\Finder\Finder;
 
-
 /**
  * Custom RoboFile commands for this project.
  *
