@@ -31,26 +31,26 @@ DDEV:
 
 ```
 ddev start
-./robo.sh ddev:init
+./robo.sh denv:local-init --env=ddev
 ```
 
 Lando:
 
 ```
 lando start
-./robo.sh lando:init
+./robo.sh denv:local-init --env=lando
 ```
 
 #### Switching between DDEV and Lando
 
 ```
 ddev poweroff
-./robo.sh lando:init
+./robo.sh denv:local-init --env=lando
 ```
 
 ```
 lando poweroff
-./robo.sh ddev:init
+./robo.sh denv:local-init --env=ddev
 ```
 
 #### Starting/Stopping the Environment

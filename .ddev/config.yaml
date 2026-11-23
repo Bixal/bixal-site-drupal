@@ -11,11 +11,11 @@ database:
     version: "10.6"
 hooks:
     post-config:
-        - exec-host: ./robo.sh common:remove-settings-php-changes
+        - exec-host: ./robo.sh denv:remove-settings-php-changes
     post-start:
         - exec: env COMPOSER_DEV=1 ./orch/build.sh;
         - exec: ./orch/build_node.sh;
-        - exec-host: ./robo.sh common:remove-settings-php-changes
+        - exec-host: ./robo.sh denv:remove-settings-php-changes
 use_dns_when_possible: true
 composer_version: "2"
 web_environment: []

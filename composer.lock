@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e16992306cd01e67e5e4152c3df1f146",
+    "content-hash": "6e6ec59105961a529dce0379d3a1bcd9",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -125,21 +125,21 @@
         },
         {
             "name": "cocur/slugify",
-            "version": "v4.7.1",
+            "version": "v4.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cocur/slugify.git",
-                "reference": "a860dab2b9f5f37775fc6414d4f049434848165f"
+                "reference": "63c4ca114ad5369422c9ca7b1db1cf337f2166e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cocur/slugify/zipball/a860dab2b9f5f37775fc6414d4f049434848165f",
-                "reference": "a860dab2b9f5f37775fc6414d4f049434848165f",
+                "url": "https://api.github.com/repos/cocur/slugify/zipball/63c4ca114ad5369422c9ca7b1db1cf337f2166e5",
+                "reference": "63c4ca114ad5369422c9ca7b1db1cf337f2166e5",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "symfony/config": "<3.4 || >=4,<4.3",
@@ -152,7 +152,7 @@
                 "latte/latte": "~2.2",
                 "league/container": "^2.2.0",
                 "mikey179/vfsstream": "~1.6.8",
-                "mockery/mockery": "^1.3",
+                "mockery/mockery": "^1.3.6",
                 "nette/di": "~2.4",
                 "pimple/pimple": "~1.1",
                 "plumphp/plum": "~0.1",
@@ -193,9 +193,9 @@
             ],
             "support": {
                 "issues": "https://github.com/cocur/slugify/issues",
-                "source": "https://github.com/cocur/slugify/tree/v4.7.1"
+                "source": "https://github.com/cocur/slugify/tree/v4.8.0"
             },
-            "time": "2025-11-27T18:57:36+00:00"
+            "time": "2026-11-18T21:58:25+00:00"
         },
         {
             "name": "composer/installers",
@@ -694,16 +694,16 @@
         },
         {
             "name": "consolidation/robo",
-            "version": "5.2.3",
+            "version": "5.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/consolidation/robo.git",
-                "reference": "78a541531cb613e9ce825b64ef3aa666d1e95598"
+                "reference": "2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/consolidation/robo/zipball/78a541531cb613e9ce825b64ef3aa666d1e95598",
-                "reference": "78a541531cb613e9ce825b64ef3aa666d1e95598",
+                "url": "https://api.github.com/repos/consolidation/robo/zipball/2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2",
+                "reference": "2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2",
                 "shasum": ""
             },
             "require": {
@@ -726,11 +726,11 @@
                 "codegyre/robo": "*"
             },
             "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.95.30",
                 "natxet/cssmin": "3.0.4",
                 "patchwork/jsqueeze": "^2",
                 "pear/archive_tar": "^1.4.4",
                 "phpunit/phpunit": "^7.5.20 || ^8 || ^9",
-                "squizlabs/php_codesniffer": "^3.6",
                 "yoast/phpunit-polyfills": "^0.2.0"
             },
             "suggest": {
@@ -761,9 +761,9 @@
             "description": "Modern task runner",
             "support": {
                 "issues": "https://github.com/consolidation/robo/issues",
-                "source": "https://github.com/consolidation/robo/tree/5.2.3"
+                "source": "https://github.com/consolidation/robo/tree/5.2.4"
             },
-            "time": "2026-11-12T17:53:46+00:00"
+            "time": "2026-11-20T19:31:06+00:00"
         },
         {
             "name": "consolidation/self-update",
@@ -6418,22 +6418,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.16.3",
+            "version": "7.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "c88a78082757dd5a0c44191651535259fcb6e605"
+                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/c88a78082757dd5a0c44191651535259fcb6e605",
-                "reference": "c88a78082757dd5a0c44191651535259fcb6e605",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.6",
-                "guzzlehttp/psr7": "^2.13.4",
+                "guzzlehttp/promises": "^2.6.2",
+                "guzzlehttp/psr7": "^2.13.6",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -6526,7 +6526,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.16.3"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
             },
             "funding": [
                 {
@@ -6542,20 +6542,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-17T16:23:09+00:00"
+            "time": "2026-11-22T16:49:11+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.6.0",
+            "version": "2.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154"
+                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/3d88c829bd5f13d13847b39067dbf09a60af2154",
-                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
+                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
                 "shasum": ""
             },
             "require": {
@@ -6610,7 +6610,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.6.0"
+                "source": "https://github.com/guzzle/promises/tree/2.6.2"
             },
             "funding": [
                 {
@@ -6626,20 +6626,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-18T12:46:59+00:00"
+            "time": "2026-11-21T03:45:23+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.4",
+            "version": "2.13.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "ad5e3f872690e1151e1171de2963150fc45ea1e3"
+                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/ad5e3f872690e1151e1171de2963150fc45ea1e3",
-                "reference": "ad5e3f872690e1151e1171de2963150fc45ea1e3",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
+                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
                 "shasum": ""
             },
             "require": {
@@ -6729,7 +6729,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.4"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.6"
             },
             "funding": [
                 {
@@ -6745,7 +6745,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-17T16:15:51+00:00"
+            "time": "2026-11-21T23:48:40+00:00"
         },
         {
             "name": "halaxa/json-machine",
@@ -7605,16 +7605,16 @@
         },
         {
             "name": "mattsqd/drupal-env",
-            "version": "2.x-dev",
+            "version": "dev-feature/57-3x",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env.git",
-                "reference": "02e88675682e24bfc0150ec0055696e6d567c461"
+                "reference": "52985ad6f1ca61c540512ddb6e4beb0826b068e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/02e88675682e24bfc0150ec0055696e6d567c461",
-                "reference": "02e88675682e24bfc0150ec0055696e6d567c461",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/52985ad6f1ca61c540512ddb6e4beb0826b068e6",
+                "reference": "52985ad6f1ca61c540512ddb6e4beb0826b068e6",
                 "shasum": ""
             },
             "require": {
@@ -7622,7 +7622,9 @@
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
+            "require-dev": {
+                "phpunit/phpunit": "^10.5 || ^11.0"
+            },
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
@@ -7662,7 +7664,7 @@
                         "[project-root]/RoboFile.php": {
                             "mode": "replace",
                             "path": "scaffolding/Robo/RoboFile.php",
-                            "overwrite": true
+                            "overwrite": false
                         },
                         "[project-root]/orch/build.sh": {
                             "mode": "replace",
@@ -7739,29 +7741,9 @@
                             "path": "scaffolding/drupal_config/settings.redis.container.php",
                             "overwrite": true
                         },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/.editorconfig": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/editorconfig",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonTrait.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonTrait.php",
-                            "overwrite": true
-                        },
                         "[web-root]/sites/default/settings.memcache.container_pure.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.memcache.container_pure.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonAbstract.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonAbstract.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonCommands.php",
                             "overwrite": true
                         },
                         "[web-root]/sites/default/settings.memcache.container_tags_db.php": {
@@ -7790,34 +7772,36 @@
             "description": "Common functional for working with local and remote Drupal environments.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env/issues",
-                "source": "https://github.com/mattsqd/drupal-env/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env/tree/feature/57-3x"
             },
-            "time": "2026-01-29T18:33:23+00:00"
+            "time": "2026-11-23T21:53:23+00:00"
         },
         {
             "name": "mattsqd/drupal-env-ddev",
-            "version": "2.x-dev",
+            "version": "dev-feature/14-3x",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-ddev.git",
-                "reference": "79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31"
+                "reference": "4019f523fc45fa0b4285d97b499e78ef6509386f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31",
-                "reference": "79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/4019f523fc45fa0b4285d97b499e78ef6509386f",
+                "reference": "4019f523fc45fa0b4285d97b499e78ef6509386f",
                 "shasum": ""
             },
             "require": {
                 "consolidation/robo": "^3.0 || ^4.0 || ^5.0",
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
-                "mattsqd/drupal-env": "2.x-dev",
+                "mattsqd/drupal-env": "^3.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
+                    "environments": {
+                        "ddev": "DrupalEnvDdev\\Environment\\DdevEnvironment"
+                    },
                     "file-mapping": {
                         "[project-root]/.gitignore": "scaffolding/gitignore-additions.txt"
                     }
@@ -7833,11 +7817,6 @@
                         "[web-root]/sites/default/settings.drupal_env.ddev.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.drupal_env.ddev.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/DdevCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/DdevCommands.php",
                             "overwrite": true
                         }
                     }
@@ -7861,35 +7840,37 @@
             "description": "Use DDEV with the Drupal Env project.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env-ddev/issues",
-                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/feature/14-3x"
             },
-            "time": "2025-07-29T18:43:36+00:00"
+            "time": "2026-11-23T21:53:43+00:00"
         },
         {
             "name": "mattsqd/drupal-env-lando",
-            "version": "2.x-dev",
+            "version": "dev-feature/23-3x",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-lando.git",
-                "reference": "e0e104499e12203d92841caae15fbcd15aac7ce7"
+                "reference": "ea101fcc8ad0515a70dc1d2b3c23cd23f2e40c7b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env-lando/zipball/e0e104499e12203d92841caae15fbcd15aac7ce7",
-                "reference": "e0e104499e12203d92841caae15fbcd15aac7ce7",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env-lando/zipball/ea101fcc8ad0515a70dc1d2b3c23cd23f2e40c7b",
+                "reference": "ea101fcc8ad0515a70dc1d2b3c23cd23f2e40c7b",
                 "shasum": ""
             },
             "require": {
                 "cocur/slugify": "^4.0.0",
                 "consolidation/robo": "^3.0 || ^4.0 || ^5.0",
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
-                "mattsqd/drupal-env": "2.x-dev",
+                "mattsqd/drupal-env": "^3.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
+                    "environments": {
+                        "lando": "DrupalEnvLando\\Environment\\LandoEnvironment"
+                    },
                     "file-mapping": {
                         "[project-root]/.gitignore": "scaffolding/gitignore-additions.txt"
                     }
@@ -7910,11 +7891,6 @@
                         "[web-root]/sites/default/settings.lando.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.lando.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/LandoCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/LandoCommands.php",
                             "overwrite": true
                         }
                     }
@@ -7938,9 +7914,9 @@
             "description": "Use Lando with the Drupal Env project.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env-lando/issues",
-                "source": "https://github.com/mattsqd/drupal-env-lando/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env-lando/tree/feature/23-3x"
             },
-            "time": "2025-09-09T19:11:29+00:00"
+            "time": "2026-11-23T21:54:01+00:00"
         },
         {
             "name": "mattsqd/robovalidate",
@@ -18667,7 +18643,26 @@
             "time": "2026-11-15T13:41:13+00:00"
         }
     ],
-    "aliases": [],
+    "aliases": [
+        {
+            "package": "mattsqd/drupal-env",
+            "version": "dev-feature/57-3x",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        },
+        {
+            "package": "mattsqd/drupal-env-ddev",
+            "version": "dev-feature/14-3x",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        },
+        {
+            "package": "mattsqd/drupal-env-lando",
+            "version": "dev-feature/23-3x",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        }
+    ],
     "minimum-stability": "stable",
     "stability-flags": {
         "drupal/anchor_link": 10,

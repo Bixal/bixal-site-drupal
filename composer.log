@@ -124,3 +124,5 @@ c30d804e5d7072245149f3e7989e47c0|Matt Poole|feature/BSD-588-replace-contact-with
 8e52d5dc72b19575fe9f07e9642e6c55|Matt Poole|feature/BSD-643-update-deps|Fri Nov 13 13:21:36 EST 2026|./composer.sh update --lock
 32e6b515eb9ead3a29ecb8c07bf70a24|Matt Poole|feature/BSD-643-update-deps|Fri Nov 13 13:21:51 EST 2026|./composer.sh update
 42d8268e22e9ed3c443529bd15ae8848|Matt Poole|feature/BSD-645-update-deps|Wed Nov 18 15:56:24 EST 2026|./composer.sh update
+f1a06f94b8801fb30b72989b32da896a|Matt Poole|feature/BSD-649-drupal-env-3|Fri Nov 20 16:08:46 EST 2026|./composer.sh require --prefer-source -W mattsqd/drupal-env:3.x-dev mattsqd/drupal-env-ddev:3.x-dev mattsqd/drupal-env-lando:3.x-dev
+31e2103cdf95b0c13f4d22ed76d68644|Matt Poole|feature/BSD-649-drupal-env-3|Mon Nov 23 17:01:25 EST 2026|./composer.sh require --prefer-source -W --no-interaction mattsqd/drupal-env:dev-feature/57-3x as 3.x-dev mattsqd/drupal-env-ddev:dev-feature/14-3x as 3.x-dev mattsqd/drupal-env-lando:dev-feature/23-3x as 3.x-dev
