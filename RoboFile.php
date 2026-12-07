@@ -1,18 +1,11 @@
 <?php
 
 use RoboEnv\ConfigSplitGroups;
-use RoboEnv\Robo\Plugin\Commands\CommonTrait;
+use DrupalEnv\Robo\DenvTrait;
 use Robo\ResultData;
 use Robo\Tasks;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Symfony\Component\Finder\Finder;
-
-// CommonTrait is scaffolded by drupal-env, but composer runs robo before
-// scaffolding (pre-drupal-scaffold-cmd), so on a fresh install it is not there
-// yet. Load the copy it is scaffolded from instead.
-if (!trait_exists(CommonTrait::class)) {
-    require_once __DIR__ . '/vendor/mattsqd/drupal-env/scaffolding/Robo/CommonTrait.php';
-}
 
 /**
  * Custom RoboFile commands for this project.
@@ -22,7 +15,7 @@ if (!trait_exists(CommonTrait::class)) {
 class RoboFile extends Tasks
 {
     // For getBinaryLocation(), it has no commands of its own.
-    use CommonTrait;
+    use DenvTrait;
 
     /**
      * Placeholder for your own project's commands.
@@ -268,7 +261,7 @@ class RoboFile extends Tasks
      *    The group to switch to. Omit to list groups and show the current one.
      *
      * @option reset Go back to the default group.
-     * @option no-update Only switch the group, do not run common:site-update.
+     * @option no-update Only switch the group, do not run denv:site-update.
      *   Use when running the drush commands yourself, such as config:import or
      *   updatedb.
      *
@@ -294,7 +287,7 @@ class RoboFile extends Tasks
         }
 
         if (!$opts['no-update']) {
-            $this->_exec('./robo.sh common:site-update');
+            $this->_exec('./robo.sh denv:site-update');
             $this->warnConfigInSync($io, "Config still differs after importing the '" . ConfigSplitGroups::current() . "' split group, so it will not import cleanly on its environments either");
         }
     }
@@ -367,7 +360,7 @@ class RoboFile extends Tasks
                     $this->captureCleanup($io, $state);
                 }
                 $io->success("The database is back to how it was before --stop, and the backups were deleted.\n"
-                    . 'If code was updated since, revert it or run ./robo.sh common:site-update.');
+                    . 'If code was updated since, revert it or run ./robo.sh denv:site-update.');
                 return;
             }
             $pathspec = $this->pathspec($state['config_dirs']);
@@ -412,7 +405,7 @@ class RoboFile extends Tasks
         }
 
         // Found now, since it cannot be once a failed update breaks vendor.
-        // The same fallback as common:composer.
+        // The same fallback as denv:composer.
         $this->composerBin = $this->getBinaryLocation($io, 'composer', 'docker run --rm -i --tty -v $PWD:/app composer:2');
         try {
             $io->section('Update code');
@@ -425,7 +418,7 @@ class RoboFile extends Tasks
             $this->captureUpdateHooks($io, $state);
         } catch (\Throwable $e) {
             $this->captureRepairAutoloader($io);
-            if ($this->captureRestoreAfterFailure($io, $state, 'The database is back to how it was before the capture. Code changes are kept, revert them or run ./robo.sh common:site-update.')) {
+            if ($this->captureRestoreAfterFailure($io, $state, 'The database is back to how it was before the capture. Code changes are kept, revert them or run ./robo.sh denv:site-update.')) {
                 $this->captureCleanup($io, $state);
             } else {
                 // Kept as if stopped, so the backups are not lost.
@@ -623,7 +616,7 @@ class RoboFile extends Tasks
     protected function captureFinish(SymfonyStyle $io): void
     {
         $io->section("Update the site on the '" . ConfigSplitGroups::current() . "' split group it started on");
-        $this->execOrFail('./robo.sh common:site-update');
+        $this->execOrFail('./robo.sh denv:site-update');
         $io->success('Config changes from update hooks are staged in git, review them with: git diff --cached');
     }
 

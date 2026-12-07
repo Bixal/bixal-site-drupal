@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e16992306cd01e67e5e4152c3df1f146",
+    "content-hash": "560383d241824ada41d62509285e7f27",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -125,21 +125,21 @@
         },
         {
             "name": "cocur/slugify",
-            "version": "v4.7.1",
+            "version": "v4.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cocur/slugify.git",
-                "reference": "a860dab2b9f5f37775fc6414d4f049434848165f"
+                "reference": "63c4ca114ad5369422c9ca7b1db1cf337f2166e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cocur/slugify/zipball/a860dab2b9f5f37775fc6414d4f049434848165f",
-                "reference": "a860dab2b9f5f37775fc6414d4f049434848165f",
+                "url": "https://api.github.com/repos/cocur/slugify/zipball/63c4ca114ad5369422c9ca7b1db1cf337f2166e5",
+                "reference": "63c4ca114ad5369422c9ca7b1db1cf337f2166e5",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "symfony/config": "<3.4 || >=4,<4.3",
@@ -152,7 +152,7 @@
                 "latte/latte": "~2.2",
                 "league/container": "^2.2.0",
                 "mikey179/vfsstream": "~1.6.8",
-                "mockery/mockery": "^1.3",
+                "mockery/mockery": "^1.3.6",
                 "nette/di": "~2.4",
                 "pimple/pimple": "~1.1",
                 "plumphp/plum": "~0.1",
@@ -193,9 +193,9 @@
             ],
             "support": {
                 "issues": "https://github.com/cocur/slugify/issues",
-                "source": "https://github.com/cocur/slugify/tree/v4.7.1"
+                "source": "https://github.com/cocur/slugify/tree/v4.8.0"
             },
-            "time": "2025-11-27T18:57:36+00:00"
+            "time": "2026-11-18T21:58:25+00:00"
         },
         {
             "name": "composer/installers",
@@ -694,16 +694,16 @@
         },
         {
             "name": "consolidation/robo",
-            "version": "5.2.3",
+            "version": "5.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/consolidation/robo.git",
-                "reference": "78a541531cb613e9ce825b64ef3aa666d1e95598"
+                "reference": "2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/consolidation/robo/zipball/78a541531cb613e9ce825b64ef3aa666d1e95598",
-                "reference": "78a541531cb613e9ce825b64ef3aa666d1e95598",
+                "url": "https://api.github.com/repos/consolidation/robo/zipball/2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2",
+                "reference": "2a2327b8dc6c893b76a6fc1cfe51cb785a38b7e2",
                 "shasum": ""
             },
             "require": {
@@ -726,11 +726,11 @@
                 "codegyre/robo": "*"
             },
             "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.95.30",
                 "natxet/cssmin": "3.0.4",
                 "patchwork/jsqueeze": "^2",
                 "pear/archive_tar": "^1.4.4",
                 "phpunit/phpunit": "^7.5.20 || ^8 || ^9",
-                "squizlabs/php_codesniffer": "^3.6",
                 "yoast/phpunit-polyfills": "^0.2.0"
             },
             "suggest": {
@@ -761,9 +761,9 @@
             "description": "Modern task runner",
             "support": {
                 "issues": "https://github.com/consolidation/robo/issues",
-                "source": "https://github.com/consolidation/robo/tree/5.2.3"
+                "source": "https://github.com/consolidation/robo/tree/5.2.4"
             },
-            "time": "2026-11-12T17:53:46+00:00"
+            "time": "2026-11-20T19:31:06+00:00"
         },
         {
             "name": "consolidation/self-update",
@@ -6418,22 +6418,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.16.3",
+            "version": "7.17.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "c88a78082757dd5a0c44191651535259fcb6e605"
+                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/c88a78082757dd5a0c44191651535259fcb6e605",
-                "reference": "c88a78082757dd5a0c44191651535259fcb6e605",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
+                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.6",
-                "guzzlehttp/psr7": "^2.13.4",
+                "guzzlehttp/promises": "^2.6.2",
+                "guzzlehttp/psr7": "^2.13.7",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -6526,7 +6526,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.16.3"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.4"
             },
             "funding": [
                 {
@@ -6542,20 +6542,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-17T16:23:09+00:00"
+            "time": "2026-12-07T03:06:33+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.6.0",
+            "version": "2.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154"
+                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/3d88c829bd5f13d13847b39067dbf09a60af2154",
-                "reference": "3d88c829bd5f13d13847b39067dbf09a60af2154",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
+                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
                 "shasum": ""
             },
             "require": {
@@ -6610,7 +6610,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.6.0"
+                "source": "https://github.com/guzzle/promises/tree/2.6.2"
             },
             "funding": [
                 {
@@ -6626,20 +6626,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-18T12:46:59+00:00"
+            "time": "2026-11-21T03:45:23+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.4",
+            "version": "2.13.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "ad5e3f872690e1151e1171de2963150fc45ea1e3"
+                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/ad5e3f872690e1151e1171de2963150fc45ea1e3",
-                "reference": "ad5e3f872690e1151e1171de2963150fc45ea1e3",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/efbd6638fa19e42cefbe89ed4f3467ed473991bb",
+                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb",
                 "shasum": ""
             },
             "require": {
@@ -6729,7 +6729,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.4"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.7"
             },
             "funding": [
                 {
@@ -6745,7 +6745,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-17T16:15:51+00:00"
+            "time": "2026-12-06T00:13:21+00:00"
         },
         {
             "name": "halaxa/json-machine",
@@ -7605,16 +7605,16 @@
         },
         {
             "name": "mattsqd/drupal-env",
-            "version": "2.x-dev",
+            "version": "3.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env.git",
-                "reference": "02e88675682e24bfc0150ec0055696e6d567c461"
+                "reference": "e2765fb7fa016765b7119e19f85e3c73d372cb14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/02e88675682e24bfc0150ec0055696e6d567c461",
-                "reference": "02e88675682e24bfc0150ec0055696e6d567c461",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/e2765fb7fa016765b7119e19f85e3c73d372cb14",
+                "reference": "e2765fb7fa016765b7119e19f85e3c73d372cb14",
                 "shasum": ""
             },
             "require": {
@@ -7622,7 +7622,9 @@
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
+            "require-dev": {
+                "phpunit/phpunit": "^10.5 || ^11.0"
+            },
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
@@ -7662,7 +7664,7 @@
                         "[project-root]/RoboFile.php": {
                             "mode": "replace",
                             "path": "scaffolding/Robo/RoboFile.php",
-                            "overwrite": true
+                            "overwrite": false
                         },
                         "[project-root]/orch/build.sh": {
                             "mode": "replace",
@@ -7739,29 +7741,9 @@
                             "path": "scaffolding/drupal_config/settings.redis.container.php",
                             "overwrite": true
                         },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/.editorconfig": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/editorconfig",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonTrait.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonTrait.php",
-                            "overwrite": true
-                        },
                         "[web-root]/sites/default/settings.memcache.container_pure.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.memcache.container_pure.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonAbstract.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonAbstract.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/CommonCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/CommonCommands.php",
                             "overwrite": true
                         },
                         "[web-root]/sites/default/settings.memcache.container_tags_db.php": {
@@ -7790,34 +7772,36 @@
             "description": "Common functional for working with local and remote Drupal environments.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env/issues",
-                "source": "https://github.com/mattsqd/drupal-env/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env/tree/3.0.1"
             },
-            "time": "2026-01-29T18:33:23+00:00"
+            "time": "2026-12-07T20:24:26+00:00"
         },
         {
             "name": "mattsqd/drupal-env-ddev",
-            "version": "2.x-dev",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-ddev.git",
-                "reference": "79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31"
+                "reference": "414d951175c05b358881f4956eb5685112d2535d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31",
-                "reference": "79cb3c798f7a01ddb37d0042bcfe4d810b6d7e31",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/414d951175c05b358881f4956eb5685112d2535d",
+                "reference": "414d951175c05b358881f4956eb5685112d2535d",
                 "shasum": ""
             },
             "require": {
                 "consolidation/robo": "^3.0 || ^4.0 || ^5.0",
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
-                "mattsqd/drupal-env": "2.x-dev",
+                "mattsqd/drupal-env": "^3.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
+                    "environments": {
+                        "ddev": "DrupalEnvDdev\\Environment\\DdevEnvironment"
+                    },
                     "file-mapping": {
                         "[project-root]/.gitignore": "scaffolding/gitignore-additions.txt"
                     }
@@ -7833,11 +7817,6 @@
                         "[web-root]/sites/default/settings.drupal_env.ddev.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.drupal_env.ddev.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/DdevCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/DdevCommands.php",
                             "overwrite": true
                         }
                     }
@@ -7861,35 +7840,37 @@
             "description": "Use DDEV with the Drupal Env project.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env-ddev/issues",
-                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/3.0.0"
             },
-            "time": "2025-07-29T18:43:36+00:00"
+            "time": "2026-12-07T20:20:44+00:00"
         },
         {
             "name": "mattsqd/drupal-env-lando",
-            "version": "2.x-dev",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-lando.git",
-                "reference": "e0e104499e12203d92841caae15fbcd15aac7ce7"
+                "reference": "d067d281e885ab4465e8a34cc53814055666c88b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env-lando/zipball/e0e104499e12203d92841caae15fbcd15aac7ce7",
-                "reference": "e0e104499e12203d92841caae15fbcd15aac7ce7",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env-lando/zipball/d067d281e885ab4465e8a34cc53814055666c88b",
+                "reference": "d067d281e885ab4465e8a34cc53814055666c88b",
                 "shasum": ""
             },
             "require": {
                 "cocur/slugify": "^4.0.0",
                 "consolidation/robo": "^3.0 || ^4.0 || ^5.0",
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
-                "mattsqd/drupal-env": "2.x-dev",
+                "mattsqd/drupal-env": "^3.0",
                 "php": ">=8.2"
             },
-            "default-branch": true,
             "type": "robo-tasks",
             "extra": {
                 "drupal-env": {
+                    "environments": {
+                        "lando": "DrupalEnvLando\\Environment\\LandoEnvironment"
+                    },
                     "file-mapping": {
                         "[project-root]/.gitignore": "scaffolding/gitignore-additions.txt"
                     }
@@ -7910,11 +7891,6 @@
                         "[web-root]/sites/default/settings.lando.php": {
                             "mode": "replace",
                             "path": "scaffolding/drupal_config/settings.lando.php",
-                            "overwrite": true
-                        },
-                        "[project-root]/RoboEnv/Robo/Plugin/Commands/LandoCommands.php": {
-                            "mode": "replace",
-                            "path": "scaffolding/Robo/LandoCommands.php",
                             "overwrite": true
                         }
                     }
@@ -7938,9 +7914,9 @@
             "description": "Use Lando with the Drupal Env project.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env-lando/issues",
-                "source": "https://github.com/mattsqd/drupal-env-lando/tree/2.x"
+                "source": "https://github.com/mattsqd/drupal-env-lando/tree/3.0.0"
             },
-            "time": "2025-09-09T19:11:29+00:00"
+            "time": "2026-12-07T20:18:51+00:00"
         },
         {
             "name": "mattsqd/robovalidate",
@@ -9856,16 +9832,16 @@
         },
         {
             "name": "symfony/cache",
-            "version": "v7.4.23",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/cache.git",
-                "reference": "bbaa2ca4a93a94532285bdd5a0caf225d34ff578"
+                "reference": "c0e98fd4826f7edbcca311a28ccefa1fc833e6f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/cache/zipball/bbaa2ca4a93a94532285bdd5a0caf225d34ff578",
-                "reference": "bbaa2ca4a93a94532285bdd5a0caf225d34ff578",
+                "url": "https://api.github.com/repos/symfony/cache/zipball/c0e98fd4826f7edbcca311a28ccefa1fc833e6f2",
+                "reference": "c0e98fd4826f7edbcca311a28ccefa1fc833e6f2",
                 "shasum": ""
             },
             "require": {
@@ -9935,7 +9911,7 @@
                 "psr6"
             ],
             "support": {
-                "source": "https://github.com/symfony/cache/tree/v7.4.23"
+                "source": "https://github.com/symfony/cache/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -9955,7 +9931,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-01T22:26:51+00:00"
+            "time": "2026-11-27T14:00:49+00:00"
         },
         {
             "name": "symfony/cache-contracts",
@@ -10039,16 +10015,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v7.4.23",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "81957c2440c05c962fe8291f318de6e85f8db330"
+                "reference": "542ec4ffb13541c31917ba720a2204f23c8e8d08"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/81957c2440c05c962fe8291f318de6e85f8db330",
-                "reference": "81957c2440c05c962fe8291f318de6e85f8db330",
+                "url": "https://api.github.com/repos/symfony/console/zipball/542ec4ffb13541c31917ba720a2204f23c8e8d08",
+                "reference": "542ec4ffb13541c31917ba720a2204f23c8e8d08",
                 "shasum": ""
             },
             "require": {
@@ -10113,7 +10089,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v7.4.23"
+                "source": "https://github.com/symfony/console/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -10133,7 +10109,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-03T21:47:07+00:00"
+            "time": "2026-11-24T15:38:27+00:00"
         },
         {
             "name": "symfony/dependency-injection",
@@ -10539,16 +10515,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.23",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "53d609da66578dad5a39fe290e8f924ec8f05e93"
+                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/53d609da66578dad5a39fe290e8f924ec8f05e93",
-                "reference": "53d609da66578dad5a39fe290e8f924ec8f05e93",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/c6adf2262feb9e08ba64632d2703987c24555e0d",
+                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d",
                 "shasum": ""
             },
             "require": {
@@ -10585,7 +10561,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.23"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -10605,20 +10581,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:27:22+00:00"
+            "time": "2026-11-27T10:49:08+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.23",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "c723f990aefe8c1053b18374faf4231eba84f518"
+                "reference": "9e170627d10f300da6854be9efbfe3040f17716e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/c723f990aefe8c1053b18374faf4231eba84f518",
-                "reference": "c723f990aefe8c1053b18374faf4231eba84f518",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/9e170627d10f300da6854be9efbfe3040f17716e",
+                "reference": "9e170627d10f300da6854be9efbfe3040f17716e",
                 "shasum": ""
             },
             "require": {
@@ -10653,7 +10629,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.23"
+                "source": "https://github.com/symfony/finder/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -10673,7 +10649,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-02T10:56:49+00:00"
+            "time": "2026-11-27T13:38:24+00:00"
         },
         {
             "name": "symfony/http-foundation",
@@ -11218,16 +11194,16 @@
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -11276,7 +11252,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -11296,7 +11272,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-15T09:18:53+00:00"
+            "time": "2026-12-05T12:29:26+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -11472,16 +11448,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -11533,7 +11509,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -11553,7 +11529,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -12041,16 +12017,16 @@
         },
         {
             "name": "symfony/process",
-            "version": "v7.4.22",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a"
+                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a",
-                "reference": "a5a6912edbbfc4c98cd080bc4bbe37c8e7eeb20a",
+                "url": "https://api.github.com/repos/symfony/process/zipball/e88ac51768062ad548bf2f900c52231e7e83e475",
+                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475",
                 "shasum": ""
             },
             "require": {
@@ -12082,7 +12058,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v7.4.22"
+                "source": "https://github.com/symfony/process/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -12102,7 +12078,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:40:16+00:00"
+            "time": "2026-11-23T08:23:51+00:00"
         },
         {
             "name": "symfony/psr-http-message-bridge",
@@ -12621,16 +12597,16 @@
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.22",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced"
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/8dff7da3a56638f1d189c5368183294102de4ced",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced",
+                "url": "https://api.github.com/repos/symfony/string/zipball/93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
                 "shasum": ""
             },
             "require": {
@@ -12688,7 +12664,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.22"
+                "source": "https://github.com/symfony/string/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -12708,7 +12684,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-23T16:51:52+00:00"
+            "time": "2026-11-25T18:09:18+00:00"
         },
         {
             "name": "symfony/translation-contracts",
@@ -13066,16 +13042,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.23",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "1e601207ffe627a2e621faa9d661f1d32dcf1cec"
+                "reference": "539dd469c25466d7225d6cadac1795201c9cf454"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/1e601207ffe627a2e621faa9d661f1d32dcf1cec",
-                "reference": "1e601207ffe627a2e621faa9d661f1d32dcf1cec",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/539dd469c25466d7225d6cadac1795201c9cf454",
+                "reference": "539dd469c25466d7225d6cadac1795201c9cf454",
                 "shasum": ""
             },
             "require": {
@@ -13118,7 +13094,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.23"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -13138,7 +13114,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:27:22+00:00"
+            "time": "2026-11-27T13:07:44+00:00"
         },
         {
             "name": "twig/html-extra",
@@ -18677,9 +18653,6 @@
         "drupal/openid_connect": 15,
         "drupal/webform": 10,
         "drupal/xmlsitemap": 10,
-        "mattsqd/drupal-env": 20,
-        "mattsqd/drupal-env-ddev": 20,
-        "mattsqd/drupal-env-lando": 20,
         "mattsqd/robovalidate": 15
     },
     "prefer-stable": true,

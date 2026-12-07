@@ -60,7 +60,7 @@ class DbCommands extends Tasks
             // code and front end are not rebuilt. Still run the one that
             // removes what ddev appends to settings.php on start.
             $this->execOrFail('ddev snapshot restore --skip-hooks ' . escapeshellarg($id));
-            $this->execOrFail('./robo.sh common:remove-settings-php-changes');
+            $this->execOrFail('./robo.sh denv:remove-settings-php-changes');
         } else {
             $file = $this->dumpFile($id, $opts['dir']);
             if (!is_file($file)) {
@@ -106,10 +106,8 @@ class DbCommands extends Tasks
      */
     protected function isDdev(): bool
     {
-        // Read the drupal-env config directly instead of using CommonTrait.
-        // That trait is scaffolded (gitignored), and Robo loads every class
-        // in this directory during the drupal-scaffold pre hook, before it
-        // exists, so depending on it here is a fatal error on a fresh clone.
+        // Read the active local environment straight from drupal-env's local
+        // config, so this command class needs no drupal-env trait.
         $file = 'roboConfDrupalEnv.local.yml';
         $config = file_exists($file) ? (Yaml::parseFile($file) ?? []) : [];
         $name = $config['flags']['common']['defaultLocalEnvironment']['name'] ?? null;
