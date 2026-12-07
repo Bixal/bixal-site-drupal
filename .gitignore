@@ -191,6 +191,9 @@ bixal-pa11y-node
 # ./npm.sh ddev or local choice
 .npm.env
 
+# Ignore planning.
+/docs/superpowers
+
 #### Appended to by mattsqd/drupal-env-lando. ####
 
 # Ignore .env files as they are personal
