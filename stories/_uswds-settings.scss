@@ -163,7 +163,11 @@
 
   // -- Button
   // -- Card
-  $theme-card-header-typeset: ("sans", "lg", 3),
+  $theme-card-header-typeset: (
+    "sans",
+    "lg",
+    3,
+  ),
   //$theme-card-flag-image-width: 'flag',
   //$theme-card-flag-min-width: 'desktop',
   // -- Checkbox
@@ -223,35 +227,45 @@
 
   // Example of a custom utility class
   // compiles as .bottom-100 { bottom:100px!important }
-  $bottom-manual-values: ("80": 80px),
-  $top-manual-values: ("6": 6px),
+  $bottom-manual-values: (
+    "80": 80px,
+  ),
+  $top-manual-values: (
+    "6": 6px,
+  ),
   //$margin-horizontal-manual-values: ('flag': 150px),
   //$width-manual-values: ('flag': 150px),
   // Turn on or off breakpoints
   $theme-utility-breakpoints: (
-      "card": false,
-      // 160px
-      "card-lg": false,
-      // 240px
-      "mobile": false,
-      // 320px
-      "mobile-lg": true,
-      // 480px
-      "tablet": true,
-      // 640px
-      "tablet-lg": true,
-      // 880px
-      "desktop": true,
-      // 1024px
-      "desktop-lg": false,
-      // 1200px
-      "widescreen": false,
-      // 1400px
-    ),
+    "card": false,
+    // 160px
+    "card-lg": false,
+    // 240px
+    "mobile": false,
+    // 320px
+    "mobile-lg": true,
+    // 480px
+    "tablet": true,
+    // 640px
+    "tablet-lg": true,
+    // 880px
+    "desktop": true,
+    // 1024px
+    "desktop-lg": false,
+    // 1200px
+    "widescreen": false,
+    // 1400px
+  ),
 
   // Max width settings, set responsive to true.
-  $max-width-settings: (output: true, responsive: true),
-  $flex-direction-settings: (output: true, responsive: true)
+  $max-width-settings: (
+    output: true,
+    responsive: true,
+  ),
+  $flex-direction-settings: (
+    output: true,
+    responsive: true,
+  )
 );
 
 // ****** Do not write any custom CSS on this file ****** //
