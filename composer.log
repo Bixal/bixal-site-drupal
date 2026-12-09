@@ -124,5 +124,5 @@ c30d804e5d7072245149f3e7989e47c0|Matt Poole|feature/BSD-588-replace-contact-with
 8e52d5dc72b19575fe9f07e9642e6c55|Matt Poole|feature/BSD-643-update-deps|Fri Nov 13 13:21:36 EST 2026|./composer.sh update --lock
 32e6b515eb9ead3a29ecb8c07bf70a24|Matt Poole|feature/BSD-643-update-deps|Fri Nov 13 13:21:51 EST 2026|./composer.sh update
 42d8268e22e9ed3c443529bd15ae8848|Matt Poole|feature/BSD-645-update-deps|Wed Nov 18 15:56:24 EST 2026|./composer.sh update
-aa6caad890134786cda1bf620a410587|Matt Poole|feature/BSD-649-drupal-env-3|Mon Dec  7 15:31:13 EST 2026|./composer.sh require --prefer-source -W --no-interaction mattsqd/drupal-env:^3.0 mattsqd/drupal-env-ddev:^3.0 mattsqd/drupal-env-lando:^3.0
-62bccdbf845456054288807ace79182f|Matt Poole|feature/BSD-654-config-split-export-db-commands-drupalenv|Mon Dec  7 15:55:23 EST 2026|./composer.sh require --prefer-source -W --no-interaction mattsqd/drupal-env:dev-feature/59-database-backups-and-config-update-capture as 3.x-dev mattsqd/drupal-env-ddev:dev-feature/16-database-backups-with-ddev-snapshots as 3.x-dev mattsqd/drupal-env-lando:dev-feature/25-310-database-backups-on-lando as 3.x-dev
+aa6caad890134786cda1bf620a410587|Matt Poole|feature/BSD-649-drupal-env-3|Mon Dec  7 15:31:13 EST 2026|./composer.sh require -W  mattsqd/drupal-env:^3.0 mattsqd/drupal-env-ddev:^3.0 mattsqd/drupal-env-lando:^3.0
+5c78972d86a13d06532146327b322677|Matt Poole|feature/BSD-654-config-split-export-db-commands-drupalenv|Wed Dec  9 13:15:15 EST 2026|./composer.sh require -W mattsqd/drupal-env:^3.1 mattsqd/drupal-env-ddev:^3.1

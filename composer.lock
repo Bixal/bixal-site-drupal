@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "88b0a3913c6101931e276aed3b45183d",
+    "content-hash": "1ee6798ba515b6013e64d492c9ec6940",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -6418,16 +6418,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.4",
+            "version": "7.17.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
+                "reference": "e69909f90dfeee0bd3e170057b18e0e82df030dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
-                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e69909f90dfeee0bd3e170057b18e0e82df030dc",
+                "reference": "e69909f90dfeee0bd3e170057b18e0e82df030dc",
                 "shasum": ""
             },
             "require": {
@@ -6526,7 +6526,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.4"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.5"
             },
             "funding": [
                 {
@@ -6542,7 +6542,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-07T03:06:33+00:00"
+            "time": "2026-12-09T17:49:47+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -7605,16 +7605,16 @@
         },
         {
             "name": "mattsqd/drupal-env",
-            "version": "dev-feature/59-database-backups-and-config-update-capture",
+            "version": "3.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env.git",
-                "reference": "e2765fb7fa016765b7119e19f85e3c73d372cb14"
+                "reference": "27f7b94989b4e26f758e945cbc2ac65678e124b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/e2765fb7fa016765b7119e19f85e3c73d372cb14",
-                "reference": "e2765fb7fa016765b7119e19f85e3c73d372cb14",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/27f7b94989b4e26f758e945cbc2ac65678e124b7",
+                "reference": "27f7b94989b4e26f758e945cbc2ac65678e124b7",
                 "shasum": ""
             },
             "require": {
@@ -7772,28 +7772,28 @@
             "description": "Common functional for working with local and remote Drupal environments.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env/issues",
-                "source": "https://github.com/mattsqd/drupal-env/tree/3.0.1"
+                "source": "https://github.com/mattsqd/drupal-env/tree/3.1.0"
             },
-            "time": "2026-12-07T20:24:26+00:00"
+            "time": "2026-12-09T18:06:34+00:00"
         },
         {
             "name": "mattsqd/drupal-env-ddev",
-            "version": "dev-feature/16-database-backups-with-ddev-snapshots",
+            "version": "3.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-ddev.git",
-                "reference": "414d951175c05b358881f4956eb5685112d2535d"
+                "reference": "a61c15b024f3dc2ce15da4a86df6b98382c56d4c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/414d951175c05b358881f4956eb5685112d2535d",
-                "reference": "414d951175c05b358881f4956eb5685112d2535d",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env-ddev/zipball/a61c15b024f3dc2ce15da4a86df6b98382c56d4c",
+                "reference": "a61c15b024f3dc2ce15da4a86df6b98382c56d4c",
                 "shasum": ""
             },
             "require": {
                 "consolidation/robo": "^3.0 || ^4.0 || ^5.0",
                 "drupal/core-composer-scaffold": "^10.0 || ^11.0",
-                "mattsqd/drupal-env": "^3.0",
+                "mattsqd/drupal-env": "^3.1",
                 "php": ">=8.2"
             },
             "type": "robo-tasks",
@@ -7840,13 +7840,13 @@
             "description": "Use DDEV with the Drupal Env project.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env-ddev/issues",
-                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/3.0.0"
+                "source": "https://github.com/mattsqd/drupal-env-ddev/tree/3.1.0"
             },
-            "time": "2026-12-07T20:20:44+00:00"
+            "time": "2026-12-09T18:09:39+00:00"
         },
         {
             "name": "mattsqd/drupal-env-lando",
-            "version": "dev-feature/25-310-database-backups-on-lando",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-lando.git",
@@ -18643,26 +18643,7 @@
             "time": "2026-11-15T13:41:13+00:00"
         }
     ],
-    "aliases": [
-        {
-            "package": "mattsqd/drupal-env",
-            "version": "dev-feature/59-database-backups-and-config-update-capture",
-            "alias": "3.x-dev",
-            "alias_normalized": "3.9999999.9999999.9999999-dev"
-        },
-        {
-            "package": "mattsqd/drupal-env-ddev",
-            "version": "dev-feature/16-database-backups-with-ddev-snapshots",
-            "alias": "3.x-dev",
-            "alias_normalized": "3.9999999.9999999.9999999-dev"
-        },
-        {
-            "package": "mattsqd/drupal-env-lando",
-            "version": "dev-feature/25-310-database-backups-on-lando",
-            "alias": "3.x-dev",
-            "alias_normalized": "3.9999999.9999999.9999999-dev"
-        }
-    ],
+    "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
         "drupal/anchor_link": 10,
@@ -18672,9 +18653,6 @@
         "drupal/openid_connect": 15,
         "drupal/webform": 10,
         "drupal/xmlsitemap": 10,
-        "mattsqd/drupal-env": 20,
-        "mattsqd/drupal-env-ddev": 20,
-        "mattsqd/drupal-env-lando": 20,
         "mattsqd/robovalidate": 15
     },
     "prefer-stable": true,
