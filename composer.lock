@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "560383d241824ada41d62509285e7f27",
+    "content-hash": "88b0a3913c6101931e276aed3b45183d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -7605,7 +7605,7 @@
         },
         {
             "name": "mattsqd/drupal-env",
-            "version": "3.0.1",
+            "version": "dev-feature/59-database-backups-and-config-update-capture",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env.git",
@@ -7778,7 +7778,7 @@
         },
         {
             "name": "mattsqd/drupal-env-ddev",
-            "version": "3.0.0",
+            "version": "dev-feature/16-database-backups-with-ddev-snapshots",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-ddev.git",
@@ -7846,7 +7846,7 @@
         },
         {
             "name": "mattsqd/drupal-env-lando",
-            "version": "3.0.0",
+            "version": "dev-feature/25-310-database-backups-on-lando",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env-lando.git",
@@ -18643,7 +18643,26 @@
             "time": "2026-11-15T13:41:13+00:00"
         }
     ],
-    "aliases": [],
+    "aliases": [
+        {
+            "package": "mattsqd/drupal-env",
+            "version": "dev-feature/59-database-backups-and-config-update-capture",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        },
+        {
+            "package": "mattsqd/drupal-env-ddev",
+            "version": "dev-feature/16-database-backups-with-ddev-snapshots",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        },
+        {
+            "package": "mattsqd/drupal-env-lando",
+            "version": "dev-feature/25-310-database-backups-on-lando",
+            "alias": "3.x-dev",
+            "alias_normalized": "3.9999999.9999999.9999999-dev"
+        }
+    ],
     "minimum-stability": "stable",
     "stability-flags": {
         "drupal/anchor_link": 10,
@@ -18653,6 +18672,9 @@
         "drupal/openid_connect": 15,
         "drupal/webform": 10,
         "drupal/xmlsitemap": 10,
+        "mattsqd/drupal-env": 20,
+        "mattsqd/drupal-env-ddev": 20,
+        "mattsqd/drupal-env-lando": 20,
         "mattsqd/robovalidate": 15
     },
     "prefer-stable": true,
