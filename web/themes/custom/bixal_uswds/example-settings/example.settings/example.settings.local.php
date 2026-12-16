@@ -1,7 +1,5 @@
 <?php
 
-// @codingStandardsIgnoreFile
-
 /**
  * @file
  * Local development override configuration feature.
@@ -56,7 +54,6 @@ $config['system.performance']['js']['preprocess'] = FALSE;
 
 /**
  * Disable the render cache.
- *
  *
  * Note: you should test with the render cache enabled, to ensure the correct
  * cacheability metadata is present. However, in the early stages of
@@ -127,7 +124,7 @@ $settings['skip_permissions_hardening'] = TRUE;
  */
 
 // Lando DB connection.
-$databases['default']['default'] = array (
+$databases['default']['default'] = [
   'database' => 'drupal9',
   'username' => 'drupal9',
   'password' => 'drupal9',
@@ -136,7 +133,7 @@ $databases['default']['default'] = array (
   'port' => '3306',
   'namespace' => 'Drupal\\Core\\Database\\Driver\\mysql',
   'driver' => 'mysql',
-);
+];
 
 // Exclude tests.
 $settings['extension_discovery_scan_tests'] = FALSE;

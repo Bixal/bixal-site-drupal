@@ -17,7 +17,7 @@ dependencies:
     - media_library_edit
     - metatag
     - path
-    - text
+    - text_with_summary
 id: node.blog.default
 targetEntityType: node
 bundle: blog

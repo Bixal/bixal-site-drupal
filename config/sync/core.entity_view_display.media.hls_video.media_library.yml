@@ -8,7 +8,7 @@ dependencies:
     - image.style.medium
     - media.type.hls_video
   module:
-    - image
+    - svg_image
 id: media.hls_video.media_library
 targetEntityType: media
 bundle: hls_video
