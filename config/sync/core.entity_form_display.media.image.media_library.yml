@@ -9,7 +9,7 @@ dependencies:
     - media.type.image
   module:
     - decorative_image_widget
-    - image
+    - svg_image
 id: media.image.media_library
 targetEntityType: media
 bundle: image
