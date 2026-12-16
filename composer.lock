@@ -7721,16 +7721,16 @@
         },
         {
             "name": "mattsqd/drupal-env",
-            "version": "3.1.0",
+            "version": "3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mattsqd/drupal-env.git",
-                "reference": "27f7b94989b4e26f758e945cbc2ac65678e124b7"
+                "reference": "0c06f636820f28e7a4353c16ebe800ee72105d29"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/27f7b94989b4e26f758e945cbc2ac65678e124b7",
-                "reference": "27f7b94989b4e26f758e945cbc2ac65678e124b7",
+                "url": "https://api.github.com/repos/mattsqd/drupal-env/zipball/0c06f636820f28e7a4353c16ebe800ee72105d29",
+                "reference": "0c06f636820f28e7a4353c16ebe800ee72105d29",
                 "shasum": ""
             },
             "require": {
@@ -7888,9 +7888,9 @@
             "description": "Common functional for working with local and remote Drupal environments.",
             "support": {
                 "issues": "https://github.com/mattsqd/drupal-env/issues",
-                "source": "https://github.com/mattsqd/drupal-env/tree/3.1.0"
+                "source": "https://github.com/mattsqd/drupal-env/tree/3.2.0"
             },
-            "time": "2026-12-09T18:06:34+00:00"
+            "time": "2026-12-16T22:11:47+00:00"
         },
         {
             "name": "mattsqd/drupal-env-ddev",
