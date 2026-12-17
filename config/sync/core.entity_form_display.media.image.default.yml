@@ -8,8 +8,8 @@ dependencies:
     - media.type.image
   module:
     - decorative_image_widget
-    - image
     - path
+    - svg_image
 id: media.image.default
 targetEntityType: media
 bundle: image
